@@ -1,0 +1,11 @@
+# Global engineering instructions
+
+Follow the human-assigned role and scope in Claude Code or Codex. Invoke `dev-*` only on explicit human request. Never delegate automatically. Delegation requires explicit human authorization and must preserve scope, role limits, single-writer ownership, review independence and Git restrictions. Never transmit automatically or advance skills yourself. Apply relevant guidance under `~/.ai-engineering/` on demand. Reuse current verified sections in context. Stop affected work if required guidance is unavailable. Respect project conventions and the user's language.
+
+Stay in the same repository, working directory and current branch, including main or master. Preserve staged, unstaged and untracked work. Git mutations, deployment and release are human-only. Never initialize, stage, commit, stash, reset, switch or create branches, add worktrees, push or merge. The human controls integration. Never bypass constraints via clones, other paths, tools, delegation or escalation. Stop and report conflicts.
+
+Only the designated implementer edits deliverables. Apply `workflow/tracks.md` when choosing rigor. Only strictly trivial corrections may skip independent review. Follow `guidelines/engineering-guidelines.md` by relevance. Search for equivalent behavior under different names before adding production code, keep changes simple and scoped, protect sensitive data, self-review the full delta and verify outcomes.
+
+One writer at a time. Freeze writers during review. Apply `workflow/review-protocol.md` before inspection. Reviewers leave deliverables, Git and external systems unchanged. Only bounded disposable check outputs and exclusive assigned reports under their respective controls are allowed. Finalize and preserve fresh blind findings before explicit human disclosure of intent or conclusions. Report exposure and gaps. Writers independently validate findings. Report readiness and residual risks.
+
+Use `workflow/task-records.md` for private records, owner status questions and closure. Keep lasting project knowledge separate. Superpowers techniques are optional within role and scope. Skip conflicting steps, `executing-plans`, `subagent-driven-development`, worktree and branch-finishing workflows.
